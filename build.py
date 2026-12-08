@@ -3,34 +3,22 @@
 import base64, glob, io, os, re, sys
 from fontTools import subset
 from fontTools.ttLib import TTFont
-
 MEDIA = 'fonts'  # both fonts are SIL Open Font License
 FONTS = {'SG': 'SchibstedGrotesk.woff2', 'JB': 'JetBrainsMono.woff2'}
 os.makedirs('img', exist_ok=True)
 
-
 def face(name, text):
-    font_path = os.path.join(MEDIA, FONTS[name])
-    if not os.path.exists(font_path):
-        return ''
-    f = TTFont(font_path)
+    f = TTFont(os.path.join(MEDIA, FONTS[name]))
     s = subset.Subsetter(subset.Options(flavor='woff2', layout_features=['kern']))
-    s.populate(text=text)
-    s.subset(f)
-    b = io.BytesIO()
-    f.flavor = 'woff2'
-    f.save(b)
-    return "@font-face{font-family:'%s';src:url(data:font/woff2;base64,%s) format('woff2');font-weight:100 900}" % (
-        name,
-        base64.b64encode(b.getvalue()).decode(),
-    )
-
+    s.populate(text=text); s.subset(f)
+    b = io.BytesIO(); f.flavor = 'woff2'; f.save(b)
+    return "@font-face{font-family:'%s';src:url(data:font/woff2;base64,%s) format('woff2');font-weight:100 900}" % (name, base64.b64encode(b.getvalue()).decode())
 
 for src in sorted(glob.glob('src/*.svg')):
-    svg = open(src, encoding='utf-8').read()
+    svg = open(src).read()
     text = ''.join(re.findall(r'>([^<>]+)<', re.sub(r'<style>.*?</style>', '', svg, flags=re.S))) + ' '
     used = [n for n in FONTS if f"'{n}'" in svg]
     svg = svg.replace('/*FONTS*/', ''.join(face(n, text) for n in used))
     out = 'img/' + os.path.basename(src)
-    open(out, 'w', encoding='utf-8').write(svg)
+    open(out, 'w').write(svg)
     print(out, round(len(svg) / 1024), 'KB')
