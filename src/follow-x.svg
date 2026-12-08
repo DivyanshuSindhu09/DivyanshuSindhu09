@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 210" width="580" height="210" role="img" aria-label="70 followers on X  @divyanshusindhu. Follow.">
+<style>
+/*FONTS*/
+.s{font-family:'SG',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:'JB',ui-monospace,SFMono-Regular,Menlo,monospace}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(12px)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><pattern id="g" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#1c2038"/></pattern></defs><rect width="580" height="210" rx="22" fill="#0f1220"/><rect width="580" height="210" rx="22" fill="url(#g)"/><rect x=".5" y=".5" width="579" height="209" rx="21.5" fill="none" stroke="#2a2f4d"/>
+<text x="48" y="60" class="m up" font-size="14" font-weight="600" fill="#9aa0c3" letter-spacing=".5">X  @DIVYANSHUSINDHU</text>
+<text x="46" y="128" class="s up" font-size="64" font-weight="800" letter-spacing="-2.4" fill="#eceefb" style="animation-delay:.1s">70<tspan class="m" font-size="18" font-weight="400" letter-spacing="0" fill="#9aa0c3" dx="14">followers</tspan></text>
+<rect x="48" y="152" width="484" height="2" rx="1" fill="#2a2f4d"/><rect x="48" y="151" width="56" height="4" rx="2" fill="#ff8a3d"/>
+<text x="48" y="186" class="m" font-size="14" fill="#7a80a8">x.com/divyanshusindhu</text>
+<g class="up" style="animation-delay:.5s"><rect x="420" y="40" width="112" height="36" rx="10" fill="#ff8a3d"/><text x="476" y="64" class="m" font-size="15" font-weight="700" fill="#0f1220" text-anchor="middle">follow →</text></g>
+</svg>
