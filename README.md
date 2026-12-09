@@ -1,4 +1,4 @@
-<a href="https://warden.divyanshusindhu.live"><img src="img/hero.svg" width="100%" alt="Hi, I'm Divyanshu. Indie developer building Warden: line-level PR audits for your whole repo."></a>
+<img src="img/hero.svg" width="100%" alt="Divyanshu Sindhu. Full Stack & AI Dev, Agentic Workflows, Creative Frontend.">
 
 <p align="center">
   <a href="https://warden.divyanshusindhu.live"><img src="img/btn-site.svg" height="40" alt="Warden"></a>
