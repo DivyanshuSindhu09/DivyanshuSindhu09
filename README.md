@@ -21,4 +21,4 @@
 
 <a href="https://warden.divyanshusindhu.live"><img src="img/warden.svg" width="100%" alt="Now building Warden: line-level PR audits backed by full repo indexing, syntax-highlighted diffs and copy-ready patch fixes."></a>
 
-<p align="center"><sub>Numbers redrawn every night by a GitHub Action · <a href="https://warden.divyanshusindhu.live">warden.divyanshusindhu.live</a></sub></p>
+<p align="center"><sub>Stats redrawn every night by a GitHub Action · <a href="https://warden.divyanshusindhu.live">warden.divyanshusindhu.live</a></sub></p>
